@@ -34,18 +34,18 @@ SHA512: bf012356ef989592dff770cfc9cca799c1c75c4da7811d47d3e71e26ac821dd783941983
 
 Package: opencode2
 Architecture: aarch64
-Installed-Size: 259780
+Installed-Size: 251076
 Maintainer: Ronald Sloan (for termux) <xkiller1177@gmail.com>
-Version: 2.4.3-1-0
+Version: 2.4.4-1-0
 Homepage: https://github.com/GeneralKaos666/opencode-android
 Depends: ripgrep, libc++
 Description: OpenCode AI coding assistant for Android/Termux
-Filename: pool/main/o/opencode2/opencode2_2.4.3-1-0_aarch64.deb
-Size: 71423016
-MD5Sum: dfaaa88a4a91d2f7da42c743b8fd0d07
-SHA1: 6ece9fcaaa137031193fbc94e83b2da79c065137
-SHA256: 803fc1b3ca1ae4f0dd60e54726237b44c99a48d4a402b22f5cca1f7437031da9
-SHA512: 1f96f596080fa0b81300906a995e4e0812253007dfdb8d15926e89d4791c6a1e1c2391ebfa2863f3a635f2f86142c8d821a7f02b78b2398b39e158b0f7452749
+Filename: pool/main/o/opencode2/opencode2_2.4.4-1-0_aarch64.deb
+Size: 72098504
+MD5Sum: b4f50278593f8cb6ba0077ef2fc07fb8
+SHA1: 747e44b7de8109a6e8e1f99808e192c816bd9059
+SHA256: 1511bb76067ee287e8076dcd8a785e571854a91a323fb84b3801e0a3cbe45d4c
+SHA512: ea2efe26c20d09fad652d73eba6cec6c64b0bb2ec85253847e62dd223002e9965d937539ac8104c3b8907d454128ef447ff1c0b3998971dd3fc958915bf35857
 
 Package: termux-dm
 Architecture: aarch64
