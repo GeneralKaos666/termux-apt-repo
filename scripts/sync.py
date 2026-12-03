@@ -116,27 +116,6 @@ def fetch_latest(cfg, fetch=fetch_json):
                 "new": m.group(1),
                 "release_base": "https://github.com/%s/releases/download/%s" % (upstream, tag),
             }
-        if name == "opencode2":
-            m = re.match(r"v(\d+\.\d+\.\d+)-android-r(\d+)$", tag)
-            if m:
-                return {"new": "%s-%s" % (m.group(1), m.group(2)), "tag": tag}
-            m = re.match(r"v(\d+\.\d+\.\d+)-android$", tag)
-            if m:
-                a = _find_asset(assets, r"opencode2[-_]([0-9][0-9A-Za-z.+-]*)-?\d*_aarch64\.(deb|pkg\.tar\.xz)$")
-                if a:
-                    return {"new": a.group(1), "tag": tag}
-                # look for release asset with -1 rev
-                a = _find_asset(assets, r"opencode2[-_]([0-9][0-9A-Za-z.+-]*)_1_aarch64\.(deb|pkg\.tar\.xz)$")
-                if a:
-                    return {"new": "%s-1" % a.group(1), "tag": tag}
-                return {"new": "%s-1" % m.group(1), "tag": tag}
-            a = _find_asset(assets, r"opencode2[_-]([0-9][0-9A-Za-z.+-]*)_aarch64\.deb$")
-            if not a:
-                a = _find_asset(assets, r"opencode2[-_]([0-9][0-9A-Za-z.+-]*)[-_]\d*_aarch64\.(deb|pkg\.tar\.xz)$")
-            if not a:
-                raise ValueError(
-                    "opencode2: unrecognized tag %r and no opencode2_*_aarch64.deb asset" % tag)
-            return {"new": a.group(1), "tag": tag}
         raise ValueError("unknown latest_release package %r" % name)
 
     if detect == "latest_tag":
@@ -319,19 +298,6 @@ def _set_in_file(path, key, value):
         f.write(new)
 
 
-def _replace_termux_download(build, new_url):
-    with open(build) as f:
-        content = f.read()
-    new, n = re.subn(
-        r'termux_download\s+"[^"]*"\s+opencode2\.zip',
-        'termux_download "%s" opencode2.zip' % new_url,
-        content, count=1)
-    if n == 0:
-        raise ValueError("termux_download opencode2.zip not found in %s" % build)
-    with open(build, "w") as f:
-        f.write(new)
-
-
 def _download_bytes(url):
     req = urllib.request.Request(url, headers={"User-Agent": "termux-apt-repo-sync"})
     with urllib.request.urlopen(req) as resp:
@@ -381,22 +347,6 @@ def bump(name, latest, root=".", download=None):
             _set_in_file(os.path.join(pkg_dir, f), "VERSION", latest["new"])
         _set_in_file(os.path.join(pkg_dir, "postinst"),
                      "RELEASE_BASE", latest["release_base"])
-
-    elif name == "opencode2":
-        build = os.path.join(pkg_dir, "build.sh")
-        _set_in_file(build, "TERMUX_PKG_VERSION", latest["new"])
-        _set_in_file(build, "TERMUX_PKG_SRCURL",
-                     "https://github.com/GeneralKaos666/opencode-android/"
-                     "archive/refs/tags/%s.tar.gz" % latest["tag"])
-        m = re.match(r"v(\d+\.\d+\.\d+)-android-r\d+", latest["tag"])
-        if not m:
-            m = re.match(r"v(\d+\.\d+\.\d+)-android$", latest["tag"])
-        if not m:
-            raise ValueError("opencode2: unrecognized tag %r" % latest["tag"])
-        zip_url = ("https://github.com/GeneralKaos666/opencode-android/"
-                   "releases/download/%s/opencode2-%s-android-aarch64.zip"
-                   % (latest["tag"], m.group(1)))
-        _replace_termux_download(build, zip_url)
 
     elif name == "termux-dm":
         build = os.path.join(pkg_dir, "build.sh")

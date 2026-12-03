@@ -28,13 +28,6 @@ def fake_fetch(url):
             "flutter_3.47.8-6_aarch64.deb.size.txt",
             "inventory.txt",
         ])
-    if "opencode-android/releases/latest" in url:
-        return _release("v2.1.4-android-r2", [
-            "opencode2-2.1.4-2-aarch64.pkg.tar.xz",
-            "opencode2-2.1.4-android-aarch64.zip",
-            "opencode2_2.1.4-2_aarch64.deb",
-            "SHA256SUMS",
-        ])
     if "termux-settings/tags" in url:
         return [{"name": "v1.1.1"}]
     if "termux-sync-rust/tags" in url:
@@ -77,14 +70,6 @@ class TestFetchLatest(unittest.TestCase):
             fetch=f)
         self.assertEqual(info["new"], "3.47.8-7")
 
-    def test_opencode2_new_from_tag(self):
-        info = sync.fetch_latest(
-            {"name": "opencode2", "detect": "latest_release",
-             "upstream": "GeneralKaos666/opencode-android"},
-            fetch=fake_fetch)
-        self.assertEqual(info["new"], "2.1.4-2")
-        self.assertEqual(info["tag"], "v2.1.4-android-r2")
-
     def test_settings_new_strips_v(self):
         info = sync.fetch_latest(
             {"name": "termux-settings", "detect": "latest_tag",
@@ -117,12 +102,12 @@ class TestFetchLatest(unittest.TestCase):
             fetch=lambda u: {"tag_name": "3.47.8", "assets": []})
         self.assertIsNone(info)
 
-    def test_bad_tag_format_raises(self):
+    def test_unknown_latest_release_package_raises(self):
         def f(url):
             return {"tag_name": "weird", "assets": [{"name": "README.md"}]}
         with self.assertRaises(ValueError):
             sync.fetch_latest(
-                {"name": "opencode2", "detect": "latest_release", "upstream": "x/y"},
+                {"name": "unknown", "detect": "latest_release", "upstream": "x/y"},
                 fetch=f)
 
 
@@ -291,25 +276,6 @@ class TestBump(unittest.TestCase):
                 'RELEASE_BASE="https://github.com/GeneralKaos666/flutter-for-termux/releases/download/3.47.9"',
                 _read(os.path.join(tmp, "packages", "flutter", "postinst")))
 
-    def test_opencode2_bump_keeps_description(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            _copy_pkg(tmp, "opencode2")
-            sync.bump("opencode2", {
-                "new": "2.1.5-1",
-                "tag": "v2.1.5-android-r1",
-            }, root=tmp)
-            build = _read(os.path.join(tmp, "packages", "opencode2", "build.sh"))
-            self.assertIn('TERMUX_PKG_VERSION="2.1.5-1"', build)
-            self.assertIn(
-                'TERMUX_PKG_SRCURL="https://github.com/GeneralKaos666/opencode-android/archive/refs/tags/v2.1.5-android-r1.tar.gz"',
-                build)
-            self.assertIn(
-                'termux_download "https://github.com/GeneralKaos666/opencode-android/releases/download/v2.1.5-android-r1/opencode2-2.1.5-android-aarch64.zip" opencode2.zip',
-                build)
-            self.assertIn(
-                'TERMUX_PKG_DESCRIPTION="OpenCode AI coding assistant for Android/Termux"',
-                build)
-
     def test_termux_settings_bump(self):
         with tempfile.TemporaryDirectory() as tmp:
             _copy_pkg(tmp, "termux-settings")
@@ -376,15 +342,15 @@ class TestStageDebs(unittest.TestCase):
             pool = os.path.join(tmp, "docs", "pool", "main")
             self._touch(os.path.join(pool, "f", "flutter",
                                      "flutter_3.47.8-6_aarch64.deb"))
-            self._touch(os.path.join(pool, "o", "opencode2",
-                                     "opencode2_2.1.4-1_aarch64.deb"))
+            self._touch(os.path.join(pool, "e", "example",
+                                     "example_1.2.3-1_aarch64.deb"))
             # freshly built .deb already staged in debs/
             self._touch(os.path.join(tmp, "debs", "flutter_3.47.9-1_aarch64.deb"))
             sync.stage_debs(root=tmp)
             debs = sorted(os.listdir(os.path.join(tmp, "debs")))
             self.assertEqual(debs, [
+                "example_1.2.3-1_aarch64.deb",
                 "flutter_3.47.9-1_aarch64.deb",
-                "opencode2_2.1.4-1_aarch64.deb",
             ])
 
 

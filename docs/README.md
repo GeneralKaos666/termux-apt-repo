@@ -5,7 +5,6 @@ APT repository for my Termux packages, published on GitHub Pages.
 | Package | Description | Architectures |
 |---------|-------------|---------------|
 | `flutter` | Flutter SDK (stable) | `all` |
-| `opencode2` | OpenCode AI coding assistant for Android/Termux | `aarch64` |
 | `termux-dm` | Termux display manager | `all` |
 | `termux-settings` | Keyboard-driven TUI to change Termux colors, app theme, and fonts | `aarch64` |
 
@@ -23,7 +22,7 @@ echo "deb [signed-by=$PREFIX/etc/apt/keyrings/termux-apt-repo.gpg] https://gener
 
 # 3. update and install
 apt update
-apt install opencode2 termux-dm
+apt install termux-dm
 ```
 
 ## Verify the key
