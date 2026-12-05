@@ -2,16 +2,16 @@ Package: flutter
 Architecture: aarch64
 Installed-Size: 4
 Maintainer: Ronald Sloan (for termux) <xkiller1177@gmail.com>
-Version: 3.50.1-1-0
+Version: 3.50.2-1-0
 Homepage: https://github.com/GeneralKaos666/flutter-for-termux
 Depends: git, which, gtk3, xorgproto, ninja, cmake, clang, pkg-config, openjdk-21, wget, curl, unzip, 7zip, binutils, tar, xz-utils
 Description: Flutter SDK (stable)
-Filename: pool/main/f/flutter/flutter_3.50.1-1-0_aarch64.deb
+Filename: pool/main/f/flutter/flutter_3.50.2-1-0_aarch64.deb
 Size: 3860
-MD5Sum: d8240497060a7e39356b73789eb5287d
-SHA1: dd23d50111d4a4fb384c4072305762693e774d7c
-SHA256: b01748451af7cbd6d740c545e8839bd34420d33b8261f641ee05c19f8dc83034
-SHA512: 7a1af3e1c0f3c1bfc8c3126edfaaa4d2b958dd94f486e8ee8f499c47396a590fddcd80c0659b3f9a3ee5822289af62161068bade7fad8ce7820235b197d5f452
+MD5Sum: e169fe9ea7dbf847376373f255c2aa81
+SHA1: 9ed8e3953bc51d11f3daf0d16016a45a3cf5236a
+SHA256: cb85b58d24e4e024c9e2265bb71f98b15a10838fceea79d459bb8d6c71b53775
+SHA512: ade9f8cd6fe3e17f8c3768d97a61a710142b9cc0a8a428348fd16bda151463c1989bad954e2268aa1d1d5955300e3170014cdd0d27ef5597ce7a1eb6012d0790
 
 Package: loaf
 Version: 0.2.0-1
