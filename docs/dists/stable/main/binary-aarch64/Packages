@@ -36,16 +36,16 @@ Package: termux-dm
 Architecture: aarch64
 Installed-Size: 80
 Maintainer: Ronald Sloan (for termux) <xkiller1177@gmail.com>
-Version: 6-morano+1784916667-0
+Version: 6-morano+1793054845-0
 Homepage: https://github.com/GeneralKaos666/termux-display-manager-repo
 Depends: python, python-tkinter, python-pillow, tigervnc, tigervnc-viewer
 Description: Termux display manager
-Filename: pool/main/t/termux-dm/termux-dm_6-morano+1784916667-0_aarch64.deb
+Filename: pool/main/t/termux-dm/termux-dm_6-morano+1793054845-0_aarch64.deb
 Size: 8604
-MD5Sum: 0437fba03dfd413ad9a220aff6446b67
-SHA1: 23b742a1878c5359d5ac0d377e4370824ea58681
-SHA256: 8f711799cb26313bb5a701436a6768c04df178ec6abf5fb23f3f944780073813
-SHA512: 8fab65e78f59f73a5b2b5811c6243120c7989fa995da04a98747a4a805fa762459ef022943be8244104fec9dea2ad55f59704ed3508d6ad57afc13acd5f8d581
+MD5Sum: 753e5a5bdcdc55ecef7e9bc0cd2256a2
+SHA1: bfea1a5bc212cfeb42d7a6e1016e89f84082f79b
+SHA256: f3d3b303bb77bcb4800f7999a79b5a185e65afbf7a8cc119ad4df2233e819e94
+SHA512: ef1fd22f708f61b42e0302cc92768faabfac0cafec0daf0fb4987004b779ba3cbc4a24b2fa6797f9634916441edf94f1dbfa644a3ba34559d900f29b0c985811
 
 Package: termux-settings
 Architecture: aarch64
