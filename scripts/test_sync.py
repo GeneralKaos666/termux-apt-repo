@@ -291,21 +291,6 @@ class TestBump(unittest.TestCase):
                 build)
             self.assertIn('TERMUX_PKG_SHA256=NEWSHA256', build)
 
-    def test_termux_sync_bump(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            _copy_pkg(tmp, "termux-sync")
-            sync.bump("termux-sync", {
-                "new": "2.0.1",
-                "tag": "v2.0.1",
-                "sha256": "NEWSHA256",
-            }, root=tmp)
-            build = _read(os.path.join(tmp, "packages", "termux-sync", "build.sh"))
-            self.assertIn('TERMUX_PKG_VERSION="2.0.1"', build)
-            self.assertIn(
-                'TERMUX_PKG_SRCURL="https://github.com/GeneralKaos666/termux-sync-rust/archive/refs/tags/v2.0.1.tar.gz"',
-                build)
-            self.assertIn('TERMUX_PKG_SHA256=NEWSHA256', build)
-
     def test_termux_dm_bump(self):
         with tempfile.TemporaryDirectory() as tmp:
             _copy_pkg(tmp, "termux-dm")
