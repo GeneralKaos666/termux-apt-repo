@@ -2,14 +2,9 @@ data/data/com.termux/files/usr/bin/loaf                                         
 data/data/com.termux/files/usr/bin/tdm                                           termux-dm
 data/data/com.termux/files/usr/bin/tdmpasswd                                     termux-dm
 data/data/com.termux/files/usr/bin/termux-settings                               termux-settings
-data/data/com.termux/files/usr/bin/termux-sync                                   termux-sync
-data/data/com.termux/files/usr/bin/termux-sync-tui                               termux-sync
 data/data/com.termux/files/usr/share/applications/loaf.desktop                   loaf
 data/data/com.termux/files/usr/share/doc/termux-dm/copyright                     termux-dm
 data/data/com.termux/files/usr/share/doc/termux-settings/copyright               termux-settings
-data/data/com.termux/files/usr/share/doc/termux-sync/LICENSE                     termux-sync
-data/data/com.termux/files/usr/share/doc/termux-sync/README.md                   termux-sync
-data/data/com.termux/files/usr/share/doc/termux-sync/copyright                   termux-sync
 data/data/com.termux/files/usr/share/icons/hicolor/128x128/apps/loaf.png         loaf
 data/data/com.termux/files/usr/share/icons/hicolor/16x16/apps/loaf.png           loaf
 data/data/com.termux/files/usr/share/icons/hicolor/256x256/apps/loaf.png         loaf
