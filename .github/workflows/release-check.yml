@@ -1,0 +1,35 @@
+name: Check repository index
+
+on:
+  push:
+    paths:
+      - "docs/dists/**"
+      - "scripts/check-release.py"
+      - ".github/workflows/release-check.yml"
+  pull_request:
+    paths:
+      - "docs/dists/**"
+      - "scripts/check-release.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release-index:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      # A Release file is a single deb822 stanza: one blank line before the
+      # hash blocks hides them from apt, which then disables the repository.
+      - name: Validate signed index
+        run: |
+          set -euo pipefail
+          export GNUPGHOME="$RUNNER_TEMP/gnupg"
+          mkdir -p "$GNUPGHOME" && chmod 700 "$GNUPGHOME"
+          gpg --batch --import docs/key.gpg
+          python3 scripts/check-release.py docs/dists/stable --inrelease --verify-signature

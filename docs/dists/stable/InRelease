@@ -9,7 +9,6 @@ Date: Fri, 11 Dec 2026 02:05:17 UTC
 Architectures: aarch64 arm
 Components: main
 Description: termux-apt-repo (personal Termux package repository)
-
 MD5Sum:
  43a7c5efa47b2e2cf2f4cb916d003bc5             1327 main/Contents-aarch64
  a12eb8fe75d896d9dd792e70c3d8cc14              250 main/Contents-aarch64.gz
@@ -21,7 +20,6 @@ MD5Sum:
  4059d198768f9f8dc9372dc1c54bc3c3               14 main/binary-arm/Packages.bz2
  fa9ac5a217b5547bc7dd4e6e894fe135               20 main/binary-arm/Packages.gz
  4c81863db9517f9327e62f4b9c18c7a0              142 main/binary-arm/Release
-
 SHA1:
  27c2b9037e48ce6a521a86c4028daa33dc83b69f             1327 main/Contents-aarch64
  6f4c15bac977e32fa44d3b0d2bb1a5bd2fe0e400              250 main/Contents-aarch64.gz
@@ -33,7 +31,6 @@ SHA1:
  64a543afbb5f4bf728636bdcbbe7a2ed0804adc2               14 main/binary-arm/Packages.bz2
  89892054d65b8b0dd6a081b33a97b6f2bd1fa267               20 main/binary-arm/Packages.gz
  79e48bfcbf186d664dff82561a7b2cc0caac283d              142 main/binary-arm/Release
-
 SHA256:
  70d35cc5fd2bd825e6ebd10ee5731ce7096d85ca10a89d2beddb5d6145b31b3a             1327 main/Contents-aarch64
  c9be29dcc4280af90734468e91c5c2fcc11997a230bbe3285406432cde6eaed9              250 main/Contents-aarch64.gz
@@ -45,7 +42,6 @@ SHA256:
  d3dda84eb03b9738d118eb2be78e246106900493c0ae07819ad60815134a8058               14 main/binary-arm/Packages.bz2
  9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64               20 main/binary-arm/Packages.gz
  e991b04b9c1161390a09c1ec9bd629327c4f0dfc29da0087453a3849f1ec4c8d              142 main/binary-arm/Release
-
 SHA512:
  af2188d2da759c362dd0af46743572364e30240fae2f7b03b14ad47836c4898bd680198793dbe8fbe84aa97f271fcb03fa8363df75679656fc0eaefe14ef1d9b             1327 main/Contents-aarch64
  3c91ed71ed89d6afbd07520be73c6f140c13601c61b05e3f96ba7cb249f6d526b050d223882ad03e2ff32da01cb970d18f56a3590c53280f4403f75c668cefd7              250 main/Contents-aarch64.gz
@@ -59,18 +55,18 @@ SHA512:
  8d030cb558c5d5a2c146a7b6c3c62d40143f4243a6253b3185f081070553531e377a5a4988db64842afd3ef1ab520662126983ab01fb36dd494dcedf735e743a              142 main/binary-arm/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAEBCAA5FiEEHe0IQEV0uGewWKe7R2/CMOy7/fAFAmsbWmAbFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMywyAAoJEEdvwjDsu/3wXrsP/3aSr4cRhvLlgM7ibAgp
-CcvbWeNujSe9TbjyhshCNUkU8RiCMOk/5/TqNL9duSEq6HdNAHP2rYmCJCB3iaoN
-o8XLUFjxQU7ylYXurZzNMztCPn4njRoj1uJwFrPGsbdmEp+Be7cFngvWeC7Mfo3X
-VKt+DsnKo7Zw9G2Qe1lHqiKmMNpvAQIuPoDZQweZK5m8NDLGtiL5GT05kCSeMkHp
-VuybLQQ3iTxhtK2/YrfbI99sJTzAwAH74fr+ovSXXinhZOfUaVyE8B+9N/K89Ew/
-NaQXN83pnhhjzaoxdt+AwH2JqhvlQt2tEcYrytHFLObEAPqfuZD3mnxFT6MQs1lw
-R+YtAoFwfh+7auNBk5r77aUGtTtlBQGZQfQjjYZC3NVFzmFStCCN+I/ZvHiV6hPr
-X+vGsSS+qGbD15eIC+9/hBUpqpo5FEjMGpebNcSPk86ElT73WRzDZmTbkCyVtZJR
-zI3SDxfm+MrmWkUrN/LmC5GX+Sdf8cms9NEoml7HaG6O9XqT7d4vM4rVKWEqJ5l4
-VgC7MbiHdwuO1ctoO1oGE5zqfXVCkkpegtR7XvYS0rd72LdmBR8h6J7GomIOVIra
-vYUZN0t7KSSlfPZ47eM1NeqwJnT7U76iQ24SH+My52b5WPGjeoql4X6Qupy70hih
-OzEwb4tJfbUtSbWnigGO+JJH
-=6eBe
+iQJPBAEBCAA5FiEEHe0IQEV0uGewWKe7R2/CMOy7/fAFAmsbZ1wbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMywyAAoJEEdvwjDsu/3wB74P/3IQtlMewt784Gw5sE8a
+NXqwtc7Ckpn50+TtdqKLC3p+cF6lgbJPpKxYMesUoBU/uko3JcawLujB6JO64Jp5
+XIp1yWq6o1xWwhJc9Wqcx+rrrf0euj1S55zUg7sJP+M7WuOrn0Srm3K97eWfo5bY
+xqg0PYur6Ki8ZSiTKNWdmD9erYYzZrRBtokZzmtoD9V1ozBO4GGdBejueLL+rcx3
+mO3QHbFwZYuRbXBGR6U8WEWmBPTLYLA930OOg+TCf+dT1sUwudulp5EKscrxEu6s
+G+bs01vo8pCNbZZr2hWKS621AqIBuBrZXSfgLFQSqz6a/RVfZm8QJBZtlzfGv9F4
+EzdcSn0SfKrm+Iny21tqit/eWKsK5yUF/xOZihnCewbQM1XqVnk+V2WZqBCmizLO
+O1/oVlFQmdg71gcJO/z2BfP/3Xz2ToU0/Q+F0TV2LGRAHpIKrGmYB5mdcLznPB2V
+6VVVc/qZKXPZDOXc5JDwGdJ9XERF9BS6lugToBG9lSaos80w3uZJXZMg5b9gXns+
+L8Q0r871CecPx34jfn8WJagbfgF5v9i6di53Kn3rQ0t4GxMSc5F+ASlaDQw5IaXF
+swxVRLSfGX7c9+6uBCVxTDOC923nVZtBeDSMaHJJyI7N0gDtkVJ0P4Dzzrf6EIZy
+YP5/tbevXRaFESgu2ef7HFbg
+=KvJZ
 -----END PGP SIGNATURE-----

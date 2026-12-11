@@ -105,6 +105,13 @@ jobs:
           python3 termux-apt-repo debs docs stable main --sign
           gpg --export 476FC230ECBBFDF0 > docs/key.gpg
 
+      # apt reads a Release file as one deb822 stanza. A blank line before the
+      # hash blocks hides them, and every client then rejects the repository
+      # with "provides only weak security information".
+      - name: Validate signed index
+        if: steps.detect.outputs.changed != '[]'
+        run: python3 scripts/check-release.py docs/dists/stable --inrelease --verify-signature
+
       - name: Commit and push
         if: steps.detect.outputs.changed != '[]'
         run: |

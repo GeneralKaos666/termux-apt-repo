@@ -53,3 +53,18 @@ gpg --export 476FC230ECBBFDF0 > docs/key.gpg
 # commit docs/ on the main branch and push.
 # (Pages source config: branch main, path /docs)
 ```
+
+## The index is generated, not hand-edited
+
+`docs/dists/stable/Release` and `InRelease` are produced by
+`./termux-apt-repo`. apt parses `Release` as a single deb822 stanza, so a blank
+line before the `MD5Sum:`, `SHA1:`, `SHA256:` or `SHA512:` block hides every
+hash from apt; clients then reject the repository with
+`E: The repository ... provides only weak security information.`
+
+Never reflow, re-indent or hand-edit these files. Regenerate and re-sign
+instead, then validate before pushing:
+
+```sh
+python3 scripts/check-release.py docs/dists/stable --inrelease --verify-signature
+```

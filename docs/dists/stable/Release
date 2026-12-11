@@ -6,7 +6,6 @@ Date: Fri, 11 Dec 2026 02:05:17 UTC
 Architectures: aarch64 arm
 Components: main
 Description: termux-apt-repo (personal Termux package repository)
-
 MD5Sum:
  43a7c5efa47b2e2cf2f4cb916d003bc5             1327 main/Contents-aarch64
  a12eb8fe75d896d9dd792e70c3d8cc14              250 main/Contents-aarch64.gz
@@ -18,7 +17,6 @@ MD5Sum:
  4059d198768f9f8dc9372dc1c54bc3c3               14 main/binary-arm/Packages.bz2
  fa9ac5a217b5547bc7dd4e6e894fe135               20 main/binary-arm/Packages.gz
  4c81863db9517f9327e62f4b9c18c7a0              142 main/binary-arm/Release
-
 SHA1:
  27c2b9037e48ce6a521a86c4028daa33dc83b69f             1327 main/Contents-aarch64
  6f4c15bac977e32fa44d3b0d2bb1a5bd2fe0e400              250 main/Contents-aarch64.gz
@@ -30,7 +28,6 @@ SHA1:
  64a543afbb5f4bf728636bdcbbe7a2ed0804adc2               14 main/binary-arm/Packages.bz2
  89892054d65b8b0dd6a081b33a97b6f2bd1fa267               20 main/binary-arm/Packages.gz
  79e48bfcbf186d664dff82561a7b2cc0caac283d              142 main/binary-arm/Release
-
 SHA256:
  70d35cc5fd2bd825e6ebd10ee5731ce7096d85ca10a89d2beddb5d6145b31b3a             1327 main/Contents-aarch64
  c9be29dcc4280af90734468e91c5c2fcc11997a230bbe3285406432cde6eaed9              250 main/Contents-aarch64.gz
@@ -42,7 +39,6 @@ SHA256:
  d3dda84eb03b9738d118eb2be78e246106900493c0ae07819ad60815134a8058               14 main/binary-arm/Packages.bz2
  9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64               20 main/binary-arm/Packages.gz
  e991b04b9c1161390a09c1ec9bd629327c4f0dfc29da0087453a3849f1ec4c8d              142 main/binary-arm/Release
-
 SHA512:
  af2188d2da759c362dd0af46743572364e30240fae2f7b03b14ad47836c4898bd680198793dbe8fbe84aa97f271fcb03fa8363df75679656fc0eaefe14ef1d9b             1327 main/Contents-aarch64
  3c91ed71ed89d6afbd07520be73c6f140c13601c61b05e3f96ba7cb249f6d526b050d223882ad03e2ff32da01cb970d18f56a3590c53280f4403f75c668cefd7              250 main/Contents-aarch64.gz
