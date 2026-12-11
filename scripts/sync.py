@@ -123,7 +123,7 @@ def fetch_latest(cfg, fetch=fetch_json):
         if not tags:
             return None
         tag = tags[0]["name"]
-        if name in ("termux-settings", "termux-sync"):
+        if name == "termux-settings":
             return {"new": tag.lstrip("v"), "tag": tag}
         return {"new": tag, "tag": tag}
 
@@ -363,15 +363,6 @@ def bump(name, latest, root=".", download=None):
             _revendor_tdm(pkg_dir, deb_path)
         finally:
             os.unlink(deb_path)
-
-    elif name == "termux-sync":
-        build = os.path.join(pkg_dir, "build.sh")
-        src_url = ("https://github.com/GeneralKaos666/termux-sync-rust/"
-                   "archive/refs/tags/%s.tar.gz" % latest["tag"])
-        sha = latest.get("sha256") or _sha256_of_url(src_url, download)
-        _set_in_file(build, "TERMUX_PKG_VERSION", latest["new"])
-        _set_in_file(build, "TERMUX_PKG_SRCURL", src_url)
-        _set_in_file(build, "TERMUX_PKG_SHA256", sha)
 
     elif name == "termux-settings":
         build = os.path.join(pkg_dir, "build.sh")

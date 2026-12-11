@@ -7,7 +7,6 @@ A standalone APT repository for my Termux packages, published on GitHub Pages.
 | `flutter` | Flutter SDK (stable) | `aarch64` |
 | `termux-dm` | Termux display manager | `aarch64` |
 | `termux-settings` | Keyboard-driven TUI to change Termux colors, app theme, and fonts | `aarch64` |
-| `termux-sync` | Back up and restore a Termux environment across devices | `aarch64`, `arm` |
 
 ## Quick start (Termux)
 
@@ -23,7 +22,7 @@ echo "deb [signed-by=$PREFIX/etc/apt/keyrings/termux-apt-repo.gpg] https://gener
 
 # 3. update and install
 apt update
-apt install termux-dm termux-sync
+apt install termux-dm
 ```
 
 ## Verify the key
@@ -65,7 +64,6 @@ It runs on a schedule (hourly), on push to `packages/**` / `sync.json` /
 | `flutter` | `GeneralKaos666/flutter-for-termux` | latest release (shim; pulls its payload) |
 | `termux-dm` | `GeneralKaos666/termux-display-manager-repo` | latest `master` commit |
 | `termux-settings` | `GeneralKaos666/termux-settings` | latest tag |
-| `termux-sync` | `GeneralKaos666/termux-sync-rust` | latest tag (`aarch64`, `arm`) |
 
 ## Required secrets
 

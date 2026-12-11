@@ -78,14 +78,6 @@ class TestFetchLatest(unittest.TestCase):
         self.assertEqual(info["new"], "1.1.1")
         self.assertEqual(info["tag"], "v1.1.1")
 
-    def test_termux_sync_new_strips_v(self):
-        info = sync.fetch_latest(
-            {"name": "termux-sync", "detect": "latest_tag",
-             "upstream": "GeneralKaos666/termux-sync-rust"},
-            fetch=fake_fetch)
-        self.assertEqual(info["new"], "2.0.0")
-        self.assertEqual(info["tag"], "v2.0.0")
-
     def test_tdm_master_head(self):
         info = sync.fetch_latest(
             {"name": "termux-dm", "detect": "master_head",
