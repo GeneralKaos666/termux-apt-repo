@@ -2,51 +2,35 @@ Origin: termux-apt-repo stable
 Label: termux-apt-repo stable
 Suite: stable
 Codename: stable
-Date: Fri, 11 Dec 2026 02:05:17 UTC
-Architectures: aarch64 arm
+Date: Fri, 11 Dec 2026 11:10:01 UTC
+Architectures: aarch64
 Components: main
 Description: termux-apt-repo (personal Termux package repository)
 MD5Sum:
- 43a7c5efa47b2e2cf2f4cb916d003bc5             1327 main/Contents-aarch64
- a12eb8fe75d896d9dd792e70c3d8cc14              250 main/Contents-aarch64.gz
- 02698455affc539fcf2d01057f6b8039             3004 main/binary-aarch64/Packages
- 7f5c3c2b5c9ef09d105e72593886bee9             1630 main/binary-aarch64/Packages.bz2
- 1b91eb2a1f0d88a49fd5805d97c40e36             1535 main/binary-aarch64/Packages.gz
- a696110b8e89906fe0997bd7d8497f85              146 main/binary-aarch64/Release
- d41d8cd98f00b204e9800998ecf8427e                0 main/binary-arm/Packages
- 4059d198768f9f8dc9372dc1c54bc3c3               14 main/binary-arm/Packages.bz2
- fa9ac5a217b5547bc7dd4e6e894fe135               20 main/binary-arm/Packages.gz
- 4c81863db9517f9327e62f4b9c18c7a0              142 main/binary-arm/Release
+ 43a7c5efa47b2e2cf2f4cb916d003bc5 1327 main/Contents-aarch64
+ 02d0a38a9fcb14d832f087c40afb53ca 252 main/Contents-aarch64.gz
+ 37047a05c8853ecef71e89902763785a 3004 main/binary-aarch64/Packages
+ ce36463bebcc20dc684c9e08671c9cfc 1642 main/binary-aarch64/Packages.bz2
+ 1baec421488cc767d9cfa25a94fa1624 1533 main/binary-aarch64/Packages.gz
+ a696110b8e89906fe0997bd7d8497f85 146 main/binary-aarch64/Release
 SHA1:
- 27c2b9037e48ce6a521a86c4028daa33dc83b69f             1327 main/Contents-aarch64
- 6f4c15bac977e32fa44d3b0d2bb1a5bd2fe0e400              250 main/Contents-aarch64.gz
- bb8c3a479020d466c10ceed2276457144ccaf984             3004 main/binary-aarch64/Packages
- f3d4cf38aff9b027b5fe034af78b97c54bd4c55c             1630 main/binary-aarch64/Packages.bz2
- 78f94a6f496455978f86e3ce014b9d8d039a9c26             1535 main/binary-aarch64/Packages.gz
- b65864b1c419d0dff4462728ee77e4d953d3ea43              146 main/binary-aarch64/Release
- da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-arm/Packages
- 64a543afbb5f4bf728636bdcbbe7a2ed0804adc2               14 main/binary-arm/Packages.bz2
- 89892054d65b8b0dd6a081b33a97b6f2bd1fa267               20 main/binary-arm/Packages.gz
- 79e48bfcbf186d664dff82561a7b2cc0caac283d              142 main/binary-arm/Release
+ 27c2b9037e48ce6a521a86c4028daa33dc83b69f 1327 main/Contents-aarch64
+ 0fa4a00fc806092a8255dd414f172643633f0378 252 main/Contents-aarch64.gz
+ d10ac5604036962527c226a5484425df099c239b 3004 main/binary-aarch64/Packages
+ d177c410fdda07e7f8b5514f7aaf7aef7bbae822 1642 main/binary-aarch64/Packages.bz2
+ fe9e523dbb4af305533c94e8594b80b9d5c256b7 1533 main/binary-aarch64/Packages.gz
+ b65864b1c419d0dff4462728ee77e4d953d3ea43 146 main/binary-aarch64/Release
 SHA256:
- 70d35cc5fd2bd825e6ebd10ee5731ce7096d85ca10a89d2beddb5d6145b31b3a             1327 main/Contents-aarch64
- c9be29dcc4280af90734468e91c5c2fcc11997a230bbe3285406432cde6eaed9              250 main/Contents-aarch64.gz
- 0b19c4f88d48232c88a257c4f799bfde96c76a07119e8e446fc3f74ef5d81383             3004 main/binary-aarch64/Packages
- a29cc58a111e066ad0915501de11b9d5ff8ba7b34e40651697a9b2bd5f5e3a5b             1630 main/binary-aarch64/Packages.bz2
- 44af3f8152fae6e70a79f321aee05acdc549bfead0f3671c6da5c4f1f48f5c55             1535 main/binary-aarch64/Packages.gz
- 4aaf94939662b2986d8ba57574a4d5e9eb0ec68f1181324e9cb6767b399bde23              146 main/binary-aarch64/Release
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-arm/Packages
- d3dda84eb03b9738d118eb2be78e246106900493c0ae07819ad60815134a8058               14 main/binary-arm/Packages.bz2
- 9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64               20 main/binary-arm/Packages.gz
- e991b04b9c1161390a09c1ec9bd629327c4f0dfc29da0087453a3849f1ec4c8d              142 main/binary-arm/Release
+ 70d35cc5fd2bd825e6ebd10ee5731ce7096d85ca10a89d2beddb5d6145b31b3a 1327 main/Contents-aarch64
+ 13781114e7c9547e9df61d9110eae82a639862811757c2864378338ccd8eda63 252 main/Contents-aarch64.gz
+ 741693ae95b8806cdcab673c027e76893aca6721fc13d3ff3e6cc26f535c2d11 3004 main/binary-aarch64/Packages
+ 3115a9a92724e3a7b99e2fe61ddcd321b17395089465788cb2bf5f1dce8ea310 1642 main/binary-aarch64/Packages.bz2
+ 34ffa98890277ad7eb0073f77595003fb488dbf553abfad2b6f766560b2f1094 1533 main/binary-aarch64/Packages.gz
+ 4aaf94939662b2986d8ba57574a4d5e9eb0ec68f1181324e9cb6767b399bde23 146 main/binary-aarch64/Release
 SHA512:
- af2188d2da759c362dd0af46743572364e30240fae2f7b03b14ad47836c4898bd680198793dbe8fbe84aa97f271fcb03fa8363df75679656fc0eaefe14ef1d9b             1327 main/Contents-aarch64
- 3c91ed71ed89d6afbd07520be73c6f140c13601c61b05e3f96ba7cb249f6d526b050d223882ad03e2ff32da01cb970d18f56a3590c53280f4403f75c668cefd7              250 main/Contents-aarch64.gz
- 141d226b09b854a65977e59aa3ec7953f05ef740e437c4a2b19ef3e2a0c3bcbdb5a27f7932642f7110717ef4b66eb9beb445126bcb40a377000ef46124b9cfcb             3004 main/binary-aarch64/Packages
- 22f0741670ac61d86d66b94eb969b25e0c89d8c7696c745096473d7a459672f26bd9d683782c26d9016d3ac1dd41c371706bbf05ee237d236f415fbf31db425e             1630 main/binary-aarch64/Packages.bz2
- 22216a9e9642511ddb9f18c7f217eccaa4ceb54791c0c551aa3ba0caa5052c52ab672590aa65c9b98f2567b0f4b346f1fd9c41dc52c60c714cf42b29188c9aa8             1535 main/binary-aarch64/Packages.gz
- 5c8e91bd54eba55eb2523cba2c3332d623a8374e9af097af8ab59426ac34f5742b44062df22b97446f24d22b283aa2276964e1b186c988a0545d75d6da37398b              146 main/binary-aarch64/Release
- cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-arm/Packages
- 6de201dfed1d45412509c65deb34690dc2d09c6aafccfe491fd2f440f92842b9c755b61dc7bcdd4cc0c9f18cf46c2b3a1241e99c4c2a33fff5555e7b2f0b6348               14 main/binary-arm/Packages.bz2
- 2e5247dde5799863460d50de4380c6fc7c7d5bd46ad677030a6da236e482bfc9a616b312d9c63ec2c42d9f2942c7bd0c0f142572df973c654c4bc11ece688d37               20 main/binary-arm/Packages.gz
- 8d030cb558c5d5a2c146a7b6c3c62d40143f4243a6253b3185f081070553531e377a5a4988db64842afd3ef1ab520662126983ab01fb36dd494dcedf735e743a              142 main/binary-arm/Release
+ af2188d2da759c362dd0af46743572364e30240fae2f7b03b14ad47836c4898bd680198793dbe8fbe84aa97f271fcb03fa8363df75679656fc0eaefe14ef1d9b 1327 main/Contents-aarch64
+ 3f71cc17de0ce3094db47ef73046f3f834c8ef75ee9fc9ae12ab84f034f4effc435214a086c3e689e69c2aa0b5bac21d2a7dd85bc54f6b0227a2adaa336da37f 252 main/Contents-aarch64.gz
+ 543908414dcf779e93202974530b1390c24a3900cd039948dfaee295fe0d8294af9eda7c258abd98f15f3dae79d4f715c2c3991146abe58a8845f3421f0f7343 3004 main/binary-aarch64/Packages
+ 3007fe66a8aea2c67a4dc2be3ec25803ef5d1ec7fb2cff70539d1d421950841ca5abced69724ef16e84332af12edbc8007541f0436c626c3ead9658bb81d52a5 1642 main/binary-aarch64/Packages.bz2
+ 6fb8e4c7cb2d2ee8b8fa4b3c8b1a9d23fcef986e0509e5e306ea6fcd31a6b08cb871e895cc42e976b175d43fe05dc8f7a92d9e46dfa700c763d38b27fa87af3d 1533 main/binary-aarch64/Packages.gz
+ 5c8e91bd54eba55eb2523cba2c3332d623a8374e9af097af8ab59426ac34f5742b44062df22b97446f24d22b283aa2276964e1b186c988a0545d75d6da37398b 146 main/binary-aarch64/Release
